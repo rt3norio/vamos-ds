@@ -1,0 +1,20 @@
+@import "./styles/tokens.css";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--vds-font-family);
+  font-size: var(--vds-font-size-md);
+  line-height: var(--vds-line-height-base);
+  color: var(--vds-color-fg);
+  background-color: var(--vds-color-bg);
+  -webkit-font-smoothing: antialiased;
+  color-scheme: light dark;
+}

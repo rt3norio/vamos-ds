@@ -1,0 +1,118 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--vds-space-1);
+  font-family: var(--vds-font-family);
+  width: 100%;
+}
+
+.label {
+  font-size: var(--vds-font-size-sm);
+  font-weight: var(--vds-font-weight-medium);
+  color: var(--vds-color-fg);
+}
+
+.required {
+  color: var(--vds-color-danger-500);
+  margin-left: 2px;
+}
+
+.inputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input {
+  width: 100%;
+  font-family: inherit;
+  color: var(--vds-color-fg);
+  background-color: var(--vds-color-bg);
+  border: 1px solid var(--vds-color-border);
+  border-radius: var(--vds-radius-md);
+  outline: none;
+  transition:
+    border-color var(--vds-duration-fast) var(--vds-easing-standard),
+    box-shadow var(--vds-duration-fast) var(--vds-easing-standard);
+}
+
+.input::placeholder {
+  color: var(--vds-color-fg-muted);
+}
+
+.input:hover:not(:disabled):not(:focus) {
+  border-color: var(--vds-color-border-strong);
+}
+
+.input:focus {
+  border-color: var(--vds-color-primary-500);
+  box-shadow: var(--vds-shadow-focus);
+}
+
+.input:disabled {
+  background-color: var(--vds-color-surface);
+  color: var(--vds-color-fg-muted);
+  cursor: not-allowed;
+}
+
+.sm {
+  font-size: var(--vds-font-size-sm);
+  padding: 6px var(--vds-space-3);
+  min-height: 28px;
+}
+
+.md {
+  font-size: var(--vds-font-size-md);
+  padding: 8px var(--vds-space-3);
+  min-height: 36px;
+}
+
+.lg {
+  font-size: var(--vds-font-size-lg);
+  padding: 10px var(--vds-space-4);
+  min-height: 44px;
+}
+
+.invalid {
+  border-color: var(--vds-color-danger-500);
+}
+
+.invalid:focus {
+  border-color: var(--vds-color-danger-500);
+  box-shadow: var(--vds-shadow-focus-danger);
+}
+
+.helper {
+  font-size: var(--vds-font-size-xs);
+  color: var(--vds-color-fg-muted);
+}
+
+.error {
+  font-size: var(--vds-font-size-xs);
+  color: var(--vds-color-danger-700);
+}
+
+.withLeading {
+  padding-left: 36px;
+}
+
+.withTrailing {
+  padding-right: 36px;
+}
+
+.adornment {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--vds-color-fg-muted);
+  pointer-events: none;
+}
+
+.leading {
+  left: var(--vds-space-3);
+}
+
+.trailing {
+  right: var(--vds-space-3);
+}
